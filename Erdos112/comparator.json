@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Erdos112.Challenge",
+  "solution_module": "Erdos112.Solution",
+  "theorem_names": [
+    "Erdos112.erdos_112.variants.ramsey_le",
+    "Erdos112.erdos_112.variants.le_ramsey3",
+    "Erdos112.erdos_112.variants.le_three_pow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
+

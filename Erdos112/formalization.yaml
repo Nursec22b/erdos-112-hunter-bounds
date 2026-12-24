@@ -1,0 +1,35 @@
+version: "v0.4"
+
+project:
+  name: "Hunter's Ramsey bounds for independent sets and transitive tournaments (Erdős problem 112)"
+  description: >-
+    Let k(n,m) be the least N such that every directed graph on N vertices contains an independent
+    set of size n or a transitive tournament of size m. Proves R(n,m) <= k(n,m), k(n,m) <= R(n,m,m)
+    and k(n,m) <= 3^(n+2m), observed by Zach Hunter on erdosproblems.com. For the lower bound, orient
+    each non-edge of a graph from its smaller to its larger vertex. For the upper bounds, colour a
+    pair by whether it has no arc, an increasing arc, or only a decreasing arc, and apply three-colour
+    Ramsey, which is proved here by induction with the bound 3^(a+b+c).
+  authors:
+    - "Cindy Fenty"
+  responsible_maintainers:
+    - "Cindy Fenty"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Erdős Problem 112"
+    id: "https://www.erdosproblems.com/112"
+    type: "other"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+    note: >-
+      States the three bounds and credits them to Zach Hunter.
+
+related_formalizations:
+  - title: "Formal Conjectures: FormalConjectures/ErdosProblems/112.lean"
+    authors:
+      - "The Formal Conjectures Authors"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/62916908758a8a28cb3cd28fb04376243a05757a/FormalConjectures/ErdosProblems/112.lean"
+    relationship: "builds-on"
+    note: >-
+      Copies the definitions and the three statements without the category attributes. No
+      mathematical novelty is claimed.
